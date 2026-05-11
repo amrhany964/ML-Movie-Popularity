@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+dataset/
+*.csv
+*.zip
+*.parquet
+
+# Models
+*.pkl
+*.h5
+*.pt
+
+# VS Code
+.vscode/
